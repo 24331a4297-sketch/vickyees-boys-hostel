@@ -1,0 +1,168 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #14213d;
+}
+
+header {
+    background: #14213d;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 22px;
+}
+
+button {
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#logout-btn {
+    background: #c9a227;
+    color: white;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+main > h1 {
+    margin-bottom: 10px;
+}
+
+main > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+#rooms-management {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+#rooms-management h2 {
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    header h2 {
+        font-size: 17px;
+    }
+
+    main {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    #rooms-management {
+        padding: 15px;
+    }
+}
+
+header div a {
+    display: inline-block;
+    color: #ffffff;
+    background-color: #c9a227;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+header div a:hover {
+    background-color: #a98216;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+header div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+header div a,
+header div button {
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    header div {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    header div a,
+    header div button {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        margin: 0;
+    }
+}
+.dashboard-footer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 25px 15px;
+    flex-wrap: wrap;
+}
+
+.dashboard-footer a,
+.dashboard-footer button {
+    padding: 12px 22px;
+    border-radius: 6px;
+    border: none;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+}
+
+.dashboard-footer a {
+    background: #c9a227;
+    color: white;
+}
+
+.dashboard-footer button {
+    background: #14243a;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .dashboard-footer {
+        flex-direction: column;
+    }
+}
